@@ -1,12 +1,6 @@
-The goal of Underpin is to provide a pattern that makes building scaleable WordPress plugins and themes easier. It
+The goal of Underpin is to provide a pattern that makes building scale-able WordPress plugins and themes easier. It
 provides support for useful utilities that plugins need as they mature, such as a solid error logging utility, a batch
 processor for upgrade routines, and a decision tree class that makes extending _and_ debugging multi-layered decisions
 way easier than traditional WordPress hooks.
 
-1. Installation
-1. Boilerplates
-1. Upgrading to 2.x
-1. Bootstrapping Your Plugin
-1. Loader Registries
-1. The Observer Pattern
-1. Template System Trait
+Fundamentally, Underpin simply a few key programming patterns that compliment the extend-able nature of a typical WordPress plugin. Things like [Loader Registries](https://github.com/Underpin-WP/underpin/wiki/Loaders-&-Object-Registries) make it possible to extend the plugin in an organized, and controllable manner, and [an Observer Pattern](https://github.com/Underpin-WP/underpin/wiki/The-Observer-Pattern), which provides a familiar `add_action`, and `add_filter`-like syntax to a more-robust pattern. This also provides support for middleware, which allows for a good blend of inheritance and composition methodologies.
